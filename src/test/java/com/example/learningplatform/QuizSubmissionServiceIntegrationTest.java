@@ -1,12 +1,22 @@
 package com.example.learningplatform;
 
-import com.example.learningplatform.entity.*;
-import com.example.learningplatform.repository.*;
+import com.example.learningplatform.entity.Category;
+import com.example.learningplatform.entity.Course;
+import com.example.learningplatform.entity.Quiz;
+import com.example.learningplatform.entity.QuizSubmission;
+import com.example.learningplatform.entity.Role;
+import com.example.learningplatform.entity.User;
+import com.example.learningplatform.repository.CategoryRepository;
+import com.example.learningplatform.repository.CourseRepository;
+import com.example.learningplatform.repository.ModuleRepository;
+import com.example.learningplatform.repository.QuizSubmissionRepository;
+import com.example.learningplatform.repository.UserRepository;
 import com.example.learningplatform.service.QuizService;
 import com.example.learningplatform.service.QuizSubmissionService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.ActiveProfiles;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
@@ -15,6 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
 @Transactional
+@ActiveProfiles("test")
 class QuizSubmissionServiceIntegrationTest {
 
     @Autowired

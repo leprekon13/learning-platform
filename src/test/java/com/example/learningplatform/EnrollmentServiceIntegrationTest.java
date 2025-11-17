@@ -1,6 +1,11 @@
 package com.example.learningplatform;
 
-import com.example.learningplatform.entity.*;
+import com.example.learningplatform.entity.Category;
+import com.example.learningplatform.entity.Course;
+import com.example.learningplatform.entity.Enrollment;
+import com.example.learningplatform.entity.EnrollmentStatus;
+import com.example.learningplatform.entity.Role;
+import com.example.learningplatform.entity.User;
 import com.example.learningplatform.repository.CategoryRepository;
 import com.example.learningplatform.repository.CourseRepository;
 import com.example.learningplatform.repository.EnrollmentRepository;
@@ -10,6 +15,7 @@ import com.example.learningplatform.service.EnrollmentService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.ActiveProfiles;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
@@ -18,6 +24,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
 @Transactional
+@ActiveProfiles("test")
 class EnrollmentServiceIntegrationTest {
 
     @Autowired
